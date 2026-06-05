@@ -1,0 +1,4 @@
+services:
+  app:
+    ports:
+      - "${USIGNAL_BIND_HOST:-127.0.0.1}:${USIGNAL_API_PORT:-8011}:8000"
